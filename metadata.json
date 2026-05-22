@@ -1,0 +1,6 @@
+{
+  "name": "Guía a Cristo",
+  "description": "Una aplicación interactiva y paso a paso para enseñar cómo guiar a un niño a Cristo basada en el Libro Sin Palabras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
